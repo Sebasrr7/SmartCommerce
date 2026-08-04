@@ -1,0 +1,1 @@
+![Diagrama de Clases](diagrama-clases.png)
